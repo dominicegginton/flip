@@ -46,8 +46,8 @@
         },
         "state": {
           "checkoutState": {
-            "revision": "e0dada9cd44e3fa7ec3b867e49a8ddbf543e3df3",
-            "version": "4.0.1"
+            "revision": "711ca908ca19d16e577d575c8d0a48151a16bb1b",
+            "version": "4.2.2"
           },
           "name": "sourceControlCheckout"
         },
@@ -63,8 +63,8 @@
         },
         "state": {
           "checkoutState": {
-            "revision": "16ac0c404320005936579f1d6454bb88dbd8d71a",
-            "version": "2.1.0"
+            "revision": "683ad3f62a80a8309740afb95fff8b7928ac504a",
+            "version": "2.2.0"
           },
           "name": "sourceControlCheckout"
         },
@@ -80,14 +80,15 @@
         },
         "state": {
           "checkoutState": {
-            "revision": "6b2aa2748a7881eebb9f84fb10c01293e15b52ca",
-            "version": "0.5.0"
+            "revision": "6a52f3251125d74daf04fcbd5e6f08a75d074382",
+            "version": "1.8.2"
           },
           "name": "sourceControlCheckout"
         },
         "subpath": "swift-argument-parser"
       }
-    ]
+    ],
+    "prebuilts": []
   },
-  "version": 6
+  "version": 7
 }
